@@ -1,0 +1,24 @@
+{
+  "Name": "Lau 2020 Human Zona Incerta Atlas",
+  "License": "CC-BY-4.0",
+  "Description": "7T MRI probabilistic and binary atlas of the human zona incerta, Forel's fields, subthalamic nucleus, red nucleus, and surrounding tracts in MNI152NLin2009bAsym space (Lau et al., 2020).",
+  "Authors": [
+    "Lau JC",
+    "Xiao Y",
+    "Haast RAM",
+    "Gilmore G",
+    "Uludag K",
+    "MacDougall KW",
+    "Menon RS",
+    "Parrent AG",
+    "Peters TM",
+    "Khan AR"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1002/hbm.25137",
+    "https://osf.io/c8p5n/"
+  ]
+}

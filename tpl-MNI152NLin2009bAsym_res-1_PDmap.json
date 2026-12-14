@@ -1,0 +1,15 @@
+{
+  "License": "CC-BY-4.0",
+  "Description": "Population median 7T quantitative proton density (PD) map (N=105 adults, ages 18-80 years) from the AHEAD database co-registered to MNI152NLin2009bAsym at 0.5 mm (reoriented from upstream RPS storage to canonical RAS+).",
+  "Authors": [
+    "Bazin PLEA",
+    "Forstmann BU",
+    "Alkemade A",
+    "Miletic S",
+    "Isherwood SJS"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21942/uva.19646364.v3",
+    "https://doi.org/10.1016/j.neuroimage.2020.117200"
+  ]
+}

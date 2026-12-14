@@ -1,3 +1,15 @@
+2.1.0 2026-12-14
+  - Added atlas-Xiao2019 (CC-BY-4.0, 22 subcortical labels on res-1 0.5 mm grid;
+    OSF xkqb3, Xiao et al., 2019).
+  - Added atlas-Lau2020ZI (CC-BY-4.0, 24 bilateral binary masks and 24 probability
+    maps of the zona incerta and surrounding structures on res-1 0.5 mm grid;
+    OSF c8p5n, Lau et al., 2020).
+  - Added AHEAD 7T quantitative MRI population median maps (res-1 R1map, R2starmap,
+    and PDmap; N=105, CC-BY-4.0, UvA Figshare 10.21942/uva.19646364.v3; reoriented
+    from RPS to RAS+).
+  - Added scripts/curate_atlases_and_qmri.py, tpl-MNI152NLin2009bAsym_atlases.tsv,
+    atlas-{Xiao2019,Lau2020ZI}_description.json, and docs/atlases/{Xiao2019,Lau2020ZI}.md.
+
 2.0.0 2026-12-08
   - template_description.json: RRID with its prefix; BIDSVersion 1.11.0,
     TemplateFlowVersion 2.0.0.
